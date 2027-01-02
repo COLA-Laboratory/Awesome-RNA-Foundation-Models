@@ -10,7 +10,7 @@ A curated, continuously updated catalog of **RNA sequence foundation models**, c
 
 - [Model Timeline](#model-timeline) — Auto-generated timeline for confirmed RNA sequence foundation model entries
 - [Paper List](#paper-list) — RNA sequence foundation models (4 views), Benchmarks, Surveys
-- [Detailed Tables](#detailed-tables) — Detailed tables for all 54 model entries, 12 benchmarks, 3 surveys
+- [Detailed Tables](#detailed-tables) — Detailed tables for all 62 model entries, 12 benchmarks, 3 surveys
 - [Abbreviations](#abbreviations)
 - [Contributing](#contributing)
 
@@ -18,13 +18,13 @@ A curated, continuously updated catalog of **RNA sequence foundation models**, c
 
 ## Model Timeline
 
-Timeline of 54 confirmed RNA sequence foundation model entries, generated from `data/papers.yaml` whenever confirmed metadata is refreshed.
+Timeline of 62 confirmed RNA sequence foundation model entries, generated from `data/papers.yaml` whenever confirmed metadata is refreshed.
 
 **Date note:** timeline dates use each model's first public release or preprint when available; paper-list dates below use formal publication or conference dates when available.
 
-**Interactive view:** [open the SVG timeline](https://raw.githack.com/COLA-Laboratory/Awesome-RNA-Foundation-Models/main/assets/model_timeline-f2ad12e51f40.svg) to click model labels and source papers.
+**Interactive view:** [open the SVG timeline](https://raw.githack.com/COLA-Laboratory/Awesome-RNA-Foundation-Models/main/assets/model_timeline-eb55d6488148.svg) to click model labels and source papers.
 
-[![RNA foundation model timeline](assets/model_timeline-f2ad12e51f40.svg)](https://raw.githack.com/COLA-Laboratory/Awesome-RNA-Foundation-Models/main/assets/model_timeline-f2ad12e51f40.svg)
+[![RNA foundation model timeline](assets/model_timeline-eb55d6488148.svg)](https://raw.githack.com/COLA-Laboratory/Awesome-RNA-Foundation-Models/main/assets/model_timeline-eb55d6488148.svg)
 
 ---
 
@@ -54,7 +54,7 @@ A survey list of RNA sequence foundation models and RNA-inclusive sequence found
 <blockquote>
 
 <details open>
-<summary><b>Core RNA Foundation Models (25)</b></summary>
+<summary><b>Core RNA Foundation Models (31)</b></summary>
 
 Primary contribution is a reusable RNA or mRNA sequence foundation model pre-trained on raw nucleotide sequences and intended for broad downstream transfer or generation.
 
@@ -158,10 +158,34 @@ Primary contribution is a reusable RNA or mRNA sequence foundation model pre-tra
 
   > Presents NucleicBERT, a 404M-parameter encoder pre-trained with masked language modeling on 30M non-coding RNA sequences from MARS, learning structural and functional organisation of RNA sequence space from single sequences without alignments or evolutionary information.
 
+- **TDMDErnie** — [TDMDErnie: Motif-Aware RNA Language Modeling with Weak Supervision for Target-Directed miRNA Degradation Prediction](https://doi.org/10.64898/2026.12.21.775852) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.21.775852) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.21.775852)
+
+  > Motivation: Target-directed miRNA degradation (TDMD) is a critical post-transcriptional mechanism regulating miRNA levels, primarily driven by extensive pairing at the miRNA 3-prime region.
+
+- **RiboLoop** — [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](http://arxiv.org/abs/2612.12434v1) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](http://arxiv.org/abs/2612.12434v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](http://arxiv.org/abs/2612.12434v1)
+
+  > RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function.
+
+- **OmegaRNA** — [OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families](https://doi.org/10.64898/2026.12.21.775736) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.21.775736) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.21.775736)
+
+  > Abstract A microRNA precursor screen of a newly sequenced genome returns far more candidate hairpins than any laboratory can test, so what matters is not how many annotated loci a predictor recovers but how many distinct microRNA families reach its shortlist.
+
+- **LUNA-FM** — [LUNA-FM: a subword foundation model for long non-coding RNAs for functional inference](https://doi.org/10.1080/15476286.2026.2763191) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1080/15476286.2026.2763191)
+
+  > Matched RNA sequence and language/foundation-model terms; needs manual review before README inclusion.
+
+- **-** — [Geometric Deep Learning for Molecular Modelling and Design](http://arxiv.org/abs/2612.35952v1) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](http://arxiv.org/abs/2612.35952v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](http://arxiv.org/abs/2612.35952v1)
+
+  > Molecules are the foundations of biological life and physical materials.
+
+- **Duet-m7G** — [Duet-m7G: Interpretable N7-methylguanosine site prediction in messenger RNA using complementary genomic and RNA language models](https://doi.org/10.1016/j.ijbiomac.2026.155691) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1016/j.ijbiomac.2026.155691)
+
+  > Matched RNA sequence and language/foundation-model terms; needs manual review before README inclusion.
+
 </details>
 
 <details open>
-<summary><b>Specialized RNA Foundation Models (20)</b></summary>
+<summary><b>Specialized RNA Foundation Models (22)</b></summary>
 
 RNA-specific pre-training is present, but the scope is constrained by RNA subtype, species, structural modality, or a narrow biological question.
 
@@ -244,6 +268,14 @@ RNA-specific pre-training is present, but the scope is constrained by RNA subtyp
 - **Orthrus** — [Orthrus: toward evolutionary and functional RNA foundation models](https://www.nature.com/articles/s41592-026-03064-3) (2026.04) [![abs](https://img.shields.io/badge/abs-2026.04-b31b1b.svg)](https://www.nature.com/articles/s41592-026-03064-3) [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace-yellow)](https://huggingface.co/quietflamingo/orthrus-large-4-track)
 
   > Introduces Orthrus, a Mamba-based mature RNA foundation model using contrastive learning on transcript isoforms and cross-species orthologs to learn evolutionary and functional RNA representations.
+
+- **RNAProfile-Q** — [RNAProfile-Q: an RNA foundation model for post-transcriptional regulation](https://doi.org/10.64898/2026.12.09.772736) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.09.772736) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.09.772736)
+
+  > Abstract RNA function emerges from the interplay between sequence and cellular context, yet experimental measurements of post-transcriptional regulation remain largely modelled in isolation.
+
+- **RNA** — [Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI](https://doi.org/10.1186/s13059-026-04371-w) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1186/s13059-026-04371-w)
+
+  > Abstract Background The regulation of mRNA decay and translation is crucial for cellular function and development; however, the complex interplay of RNA-binding proteins (RBPs) regulating these processes remains incompletely understood.
 
 </details>
 
@@ -433,7 +465,7 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 </details>
 
 <details open>
-<summary><b>UTR Sequence Models (2)</b></summary>
+<summary><b>UTR Sequence Models (3)</b></summary>
 
 - **UTR-LM** — [A 5′ UTR language model for decoding untranslated regions of mRNA and function predictions](https://www.nature.com/articles/s42256-024-00823-9) (2024.04) [![abs](https://img.shields.io/badge/abs-2024.04-b31b1b.svg)](https://www.nature.com/articles/s42256-024-00823-9) [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace-yellow)](https://huggingface.co/multimolecule/utrlm-te_el)
 
@@ -443,10 +475,14 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 
   > Presents 3UTRBERT, a BERT model pre-trained on GENCODE 3'UTR sequences using 3-mer tokenization, capturing regulatory motifs for predicting mRNA stability, polyadenylation, and subcellular localization.
 
+- **RNA** — [Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI](https://doi.org/10.1186/s13059-026-04371-w) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1186/s13059-026-04371-w)
+
+  > Abstract Background The regulation of mRNA decay and translation is crucial for cellular function and development; however, the complex interplay of RNA-binding proteins (RBPs) regulating these processes remains incompletely understood.
+
 </details>
 
 <details open>
-<summary><b>Specific RNA Type Models (6)</b></summary>
+<summary><b>Specific RNA Type Models (7)</b></summary>
 
 - **SpliceBERT** — [Self-supervised learning on millions of primary RNA sequences from 72 vertebrates improves sequence-based RNA splicing prediction](https://doi.org/10.1093/bib/bbae163) (2024.03) [![abs](https://img.shields.io/badge/abs-2024.03-b31b1b.svg)](https://doi.org/10.1093/bib/bbae163) [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/chenkenbio/SpliceBERT)
 
@@ -472,6 +508,10 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 
   > Introduces Orthrus, a Mamba-based mature RNA foundation model using contrastive learning on transcript isoforms and cross-species orthologs to learn evolutionary and functional RNA representations.
 
+- **RNAProfile-Q** — [RNAProfile-Q: an RNA foundation model for post-transcriptional regulation](https://doi.org/10.64898/2026.12.09.772736) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.09.772736) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.09.772736)
+
+  > Abstract RNA function emerges from the interplay between sequence and cellular context, yet experimental measurements of post-transcriptional regulation remain largely modelled in isolation.
+
 </details>
 
 <details open>
@@ -496,7 +536,7 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 </details>
 
 <details open>
-<summary><b>RNA Generative Models (3)</b></summary>
+<summary><b>RNA Generative Models (5)</b></summary>
 
 - **GenerRNA** — [GenerRNA: A generative pre-trained language model for de novo RNA design](https://doi.org/10.1371/journal.pone.0310814) (2024.10) [![abs](https://img.shields.io/badge/abs-2024.10-b31b1b.svg)](https://doi.org/10.1371/journal.pone.0310814) [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace-yellow)](https://huggingface.co/pfnet/GenerRNA)
 
@@ -510,10 +550,18 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 
   > Introduces EVA, a Mixture-of-Experts decoder model for long-context RNA sequence generation, trained on 114M+ full-length RNA sequences for generating diverse functional RNA molecules at unprecedented lengths.
 
+- **RiboLoop** — [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](http://arxiv.org/abs/2612.12434v1) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](http://arxiv.org/abs/2612.12434v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](http://arxiv.org/abs/2612.12434v1)
+
+  > RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function.
+
+- **-** — [Geometric Deep Learning for Molecular Modelling and Design](http://arxiv.org/abs/2612.35952v1) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](http://arxiv.org/abs/2612.35952v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](http://arxiv.org/abs/2612.35952v1)
+
+  > Molecules are the foundations of biological life and physical materials.
+
 </details>
 
 <details open>
-<summary><b>General / Other RNA Models (5)</b></summary>
+<summary><b>General / Other RNA Models (9)</b></summary>
 
 - **Uni-RNA** — [Uni-RNA: Universal Pre-trained Models for RNA across Species](https://www.biorxiv.org/content/10.1101/2023.07.11.548588v1) (2023.07, preprint) [![abs](https://img.shields.io/badge/abs-2023.07-b31b1b.svg)](https://www.biorxiv.org/content/10.1101/2023.07.11.548588v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://www.biorxiv.org/content/10.1101/2023.07.11.548588v1) [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/ComDec/unirna_tf)
 
@@ -534,6 +582,22 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 - **RIBOSPAN** — [RIBOSPAN: A Long-Context RNA Foundation Model for Versatile RNA Modeling](https://arxiv.org/abs/2608.22849v2) (2026.08, preprint) [![abs](https://img.shields.io/badge/abs-2026.08-b31b1b.svg)](https://arxiv.org/abs/2608.22849v2) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://arxiv.org/abs/2608.22849v2) [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/GAIR-NLP/RIBOSPAN-FM) [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace-yellow)](https://huggingface.co/SII-GAIR-NLP/RIBOSPAN-FM)
 
   > Presents RIBOSPAN, a 1.61B-parameter bidirectional Transformer encoder pre-trained with two-stage masked language modeling on 67.6M RNA sequences (85.7B nucleotides) drawn from RNAcentral and Ensembl, using RoPE and a native 10,240-nt context so full-length transcripts are modelled at single-nucleotide resolution.
+
+- **TDMDErnie** — [TDMDErnie: Motif-Aware RNA Language Modeling with Weak Supervision for Target-Directed miRNA Degradation Prediction](https://doi.org/10.64898/2026.12.21.775852) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.21.775852) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.21.775852)
+
+  > Motivation: Target-directed miRNA degradation (TDMD) is a critical post-transcriptional mechanism regulating miRNA levels, primarily driven by extensive pairing at the miRNA 3-prime region.
+
+- **OmegaRNA** — [OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families](https://doi.org/10.64898/2026.12.21.775736) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.21.775736) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.21.775736)
+
+  > Abstract A microRNA precursor screen of a newly sequenced genome returns far more candidate hairpins than any laboratory can test, so what matters is not how many annotated loci a predictor recovers but how many distinct microRNA families reach its shortlist.
+
+- **LUNA-FM** — [LUNA-FM: a subword foundation model for long non-coding RNAs for functional inference](https://doi.org/10.1080/15476286.2026.2763191) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1080/15476286.2026.2763191)
+
+  > Matched RNA sequence and language/foundation-model terms; needs manual review before README inclusion.
+
+- **Duet-m7G** — [Duet-m7G: Interpretable N7-methylguanosine site prediction in messenger RNA using complementary genomic and RNA language models](https://doi.org/10.1016/j.ijbiomac.2026.155691) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1016/j.ijbiomac.2026.155691)
+
+  > Matched RNA sequence and language/foundation-model terms; needs manual review before README inclusion.
 
 </details>
 
@@ -572,7 +636,7 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 <blockquote>
 
 <details open>
-<summary><b>Encoder-only (BERT-family) (34)</b></summary>
+<summary><b>Encoder-only (BERT-family) (40)</b></summary>
 
 - **RNABert** — [Informative RNA base embedding for RNA structural alignment and clustering by deep representation learning](https://doi.org/10.1093/nargab/lqac012) (2022.01) [![abs](https://img.shields.io/badge/abs-2022.01-b31b1b.svg)](https://doi.org/10.1093/nargab/lqac012) [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/mana438/RNABERT)
 
@@ -710,10 +774,34 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 
   > Presents NucleicBERT, a 404M-parameter encoder pre-trained with masked language modeling on 30M non-coding RNA sequences from MARS, learning structural and functional organisation of RNA sequence space from single sequences without alignments or evolutionary information.
 
+- **TDMDErnie** — [TDMDErnie: Motif-Aware RNA Language Modeling with Weak Supervision for Target-Directed miRNA Degradation Prediction](https://doi.org/10.64898/2026.12.21.775852) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.21.775852) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.21.775852)
+
+  > Motivation: Target-directed miRNA degradation (TDMD) is a critical post-transcriptional mechanism regulating miRNA levels, primarily driven by extensive pairing at the miRNA 3-prime region.
+
+- **RNAProfile-Q** — [RNAProfile-Q: an RNA foundation model for post-transcriptional regulation](https://doi.org/10.64898/2026.12.09.772736) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.09.772736) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.09.772736)
+
+  > Abstract RNA function emerges from the interplay between sequence and cellular context, yet experimental measurements of post-transcriptional regulation remain largely modelled in isolation.
+
+- **OmegaRNA** — [OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families](https://doi.org/10.64898/2026.12.21.775736) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.21.775736) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.21.775736)
+
+  > Abstract A microRNA precursor screen of a newly sequenced genome returns far more candidate hairpins than any laboratory can test, so what matters is not how many annotated loci a predictor recovers but how many distinct microRNA families reach its shortlist.
+
+- **LUNA-FM** — [LUNA-FM: a subword foundation model for long non-coding RNAs for functional inference](https://doi.org/10.1080/15476286.2026.2763191) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1080/15476286.2026.2763191)
+
+  > Matched RNA sequence and language/foundation-model terms; needs manual review before README inclusion.
+
+- **RNA** — [Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI](https://doi.org/10.1186/s13059-026-04371-w) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1186/s13059-026-04371-w)
+
+  > Abstract Background The regulation of mRNA decay and translation is crucial for cellular function and development; however, the complex interplay of RNA-binding proteins (RBPs) regulating these processes remains incompletely understood.
+
+- **Duet-m7G** — [Duet-m7G: Interpretable N7-methylguanosine site prediction in messenger RNA using complementary genomic and RNA language models](https://doi.org/10.1016/j.ijbiomac.2026.155691) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1016/j.ijbiomac.2026.155691)
+
+  > Matched RNA sequence and language/foundation-model terms; needs manual review before README inclusion.
+
 </details>
 
 <details open>
-<summary><b>Decoder-only (GPT-family) (7)</b></summary>
+<summary><b>Decoder-only (GPT-family) (8)</b></summary>
 
 - **GenSLM** — [GenSLMs: Genome-scale language models reveal SARS-CoV-2 evolutionary dynamics](https://doi.org/10.1177/10943420231201154) (2023.11) [![abs](https://img.shields.io/badge/abs-2023.11-b31b1b.svg)](https://doi.org/10.1177/10943420231201154)
 
@@ -742,6 +830,10 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 - **OmniNA** — [A foundation model for nucleotide sequences](https://academic.oup.com/nar/article/54/6/gkag083/8528802) (2026.03) [![abs](https://img.shields.io/badge/abs-2026.03-b31b1b.svg)](https://academic.oup.com/nar/article/54/6/gkag083/8528802) [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/xilinshen/OmniNA) [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace-yellow)](https://huggingface.co/XLS/OmniNA-1.7B)
 
   > Introduces OmniNA, an annotation-aware generative foundation model for nucleic acid sequences trained on NCBI NT nucleotide sequences and annotations spanning genomic DNA and RNA, with reusable representations for genomics and transcriptomics tasks.
+
+- **RiboLoop** — [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](http://arxiv.org/abs/2612.12434v1) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](http://arxiv.org/abs/2612.12434v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](http://arxiv.org/abs/2612.12434v1)
+
+  > RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function.
 
 </details>
 
@@ -800,7 +892,7 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 </details>
 
 <details open>
-<summary><b>Specialized (Diffusion, MoE, GNN, Multimodal) (2)</b></summary>
+<summary><b>Specialized (Diffusion, MoE, GNN, Multimodal) (3)</b></summary>
 
 - **RNAGenesis** — [RNAGenesis: A Generalist Foundation Model for Functional RNA Therapeutics](https://www.biorxiv.org/content/10.1101/2024.12.30.630826v2) (2024.12, preprint) [![abs](https://img.shields.io/badge/abs-2024.12-b31b1b.svg)](https://www.biorxiv.org/content/10.1101/2024.12.30.630826v2) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://www.biorxiv.org/content/10.1101/2024.12.30.630826v2) [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace-yellow)](https://huggingface.co/Zaixi/RNAGenesis)
 
@@ -809,6 +901,10 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 - **EVA** — [A Long-Context Generative Foundation Model Deciphers RNA Design Principles](https://www.biorxiv.org/content/10.64898/2026.03.17.712398v2) (2026.03, preprint) [![abs](https://img.shields.io/badge/abs-2026.03-b31b1b.svg)](https://www.biorxiv.org/content/10.64898/2026.03.17.712398v2) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://www.biorxiv.org/content/10.64898/2026.03.17.712398v2)
 
   > Introduces EVA, a Mixture-of-Experts decoder model for long-context RNA sequence generation, trained on 114M+ full-length RNA sequences for generating diverse functional RNA molecules at unprecedented lengths.
+
+- **-** — [Geometric Deep Learning for Molecular Modelling and Design](http://arxiv.org/abs/2612.35952v1) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](http://arxiv.org/abs/2612.35952v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](http://arxiv.org/abs/2612.35952v1)
+
+  > Molecules are the foundations of biological life and physical materials.
 
 </details>
 
@@ -822,7 +918,7 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 <blockquote>
 
 <details open>
-<summary><b>Single Nucleotide Token (SNT) (31)</b></summary>
+<summary><b>Single Nucleotide Token (SNT) (39)</b></summary>
 
 - **RNABert** — [Informative RNA base embedding for RNA structural alignment and clustering by deep representation learning](https://doi.org/10.1093/nargab/lqac012) (2022.01) [![abs](https://img.shields.io/badge/abs-2022.01-b31b1b.svg)](https://doi.org/10.1093/nargab/lqac012) [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/mana438/RNABERT)
 
@@ -947,6 +1043,38 @@ The model is not RNA-only, but its pre-training corpus explicitly includes RNA /
 - **NucleicBERT** — [NucleicBERT interprets RNA sequence space through self-supervised language modelling](https://www.nature.com/articles/s42256-026-01295-9) (2026.09) [![abs](https://img.shields.io/badge/abs-2026.09-b31b1b.svg)](https://www.nature.com/articles/s42256-026-01295-9) [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/KIT-MBS/NucleicBERT)
 
   > Presents NucleicBERT, a 404M-parameter encoder pre-trained with masked language modeling on 30M non-coding RNA sequences from MARS, learning structural and functional organisation of RNA sequence space from single sequences without alignments or evolutionary information.
+
+- **TDMDErnie** — [TDMDErnie: Motif-Aware RNA Language Modeling with Weak Supervision for Target-Directed miRNA Degradation Prediction](https://doi.org/10.64898/2026.12.21.775852) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.21.775852) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.21.775852)
+
+  > Motivation: Target-directed miRNA degradation (TDMD) is a critical post-transcriptional mechanism regulating miRNA levels, primarily driven by extensive pairing at the miRNA 3-prime region.
+
+- **RiboLoop** — [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](http://arxiv.org/abs/2612.12434v1) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](http://arxiv.org/abs/2612.12434v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](http://arxiv.org/abs/2612.12434v1)
+
+  > RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function.
+
+- **RNAProfile-Q** — [RNAProfile-Q: an RNA foundation model for post-transcriptional regulation](https://doi.org/10.64898/2026.12.09.772736) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.09.772736) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.09.772736)
+
+  > Abstract RNA function emerges from the interplay between sequence and cellular context, yet experimental measurements of post-transcriptional regulation remain largely modelled in isolation.
+
+- **OmegaRNA** — [OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families](https://doi.org/10.64898/2026.12.21.775736) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.64898/2026.12.21.775736) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](https://doi.org/10.64898/2026.12.21.775736)
+
+  > Abstract A microRNA precursor screen of a newly sequenced genome returns far more candidate hairpins than any laboratory can test, so what matters is not how many annotated loci a predictor recovers but how many distinct microRNA families reach its shortlist.
+
+- **LUNA-FM** — [LUNA-FM: a subword foundation model for long non-coding RNAs for functional inference](https://doi.org/10.1080/15476286.2026.2763191) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1080/15476286.2026.2763191)
+
+  > Matched RNA sequence and language/foundation-model terms; needs manual review before README inclusion.
+
+- **RNA** — [Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI](https://doi.org/10.1186/s13059-026-04371-w) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1186/s13059-026-04371-w)
+
+  > Abstract Background The regulation of mRNA decay and translation is crucial for cellular function and development; however, the complex interplay of RNA-binding proteins (RBPs) regulating these processes remains incompletely understood.
+
+- **-** — [Geometric Deep Learning for Molecular Modelling and Design](http://arxiv.org/abs/2612.35952v1) (2026.12, preprint) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](http://arxiv.org/abs/2612.35952v1) [![preprint](https://img.shields.io/badge/preprint-gray.svg)](http://arxiv.org/abs/2612.35952v1)
+
+  > Molecules are the foundations of biological life and physical materials.
+
+- **Duet-m7G** — [Duet-m7G: Interpretable N7-methylguanosine site prediction in messenger RNA using complementary genomic and RNA language models](https://doi.org/10.1016/j.ijbiomac.2026.155691) (2026.12) [![abs](https://img.shields.io/badge/abs-2026.12-b31b1b.svg)](https://doi.org/10.1016/j.ijbiomac.2026.155691)
+
+  > Matched RNA sequence and language/foundation-model terms; needs manual review before README inclusion.
 
 </details>
 
@@ -1214,6 +1342,7 @@ Models focused on untranslated regions (5'UTR, 3'UTR).
 |:------|:------|:-----:|:----:|:----:|:-------------|:-------|:------------------|:-------------|
 | <nobr>**UTR-LM**</nobr> | <nobr>Specialized RNA Foundation Models</nobr> | <nobr>[Paper](https://www.nature.com/articles/s42256-024-00823-9)</nobr> | <nobr>[Code](https://huggingface.co/multimolecule/utrlm-te_el)</nobr> | <nobr>2024.04</nobr> | <nobr>Encoder-only</nobr> | <nobr>1M</nobr> | <nobr>Ensembl 5'UTR (>214K seqs + synthetic)</nobr> | <nobr>SNT</nobr> |
 | <nobr>**3UTRBERT**</nobr> | <nobr>Specialized RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.1002/advs.202407013)</nobr> | <nobr>[Code](https://github.com/yangyn533/3UTRBERT)</nobr> | <nobr>2024.10</nobr> | <nobr>Encoder-only</nobr> | <nobr>86M</nobr> | <nobr>GENCODE 3'UTR (20K seqs)</nobr> | <nobr>3-mer</nobr> |
+| <nobr>**RNA**</nobr> | <nobr>Specialized RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.1186/s13059-026-04371-w)</nobr> | - | <nobr>2026.12</nobr> | <nobr>Encoder-only</nobr> | - | - | <nobr>SNT</nobr> |
 
 </details>
 
@@ -1230,6 +1359,7 @@ Models targeting specific RNA types or species (splicing, lncRNA, G-quadruplex, 
 | <nobr>**LncRNA-BERT**</nobr> | <nobr>Specialized RNA Foundation Models</nobr> | <nobr>[Paper](https://www.biorxiv.org/content/10.1101/2025.01.09.632168v1)</nobr> | <nobr>[Code](https://github.com/luukromeijn/lncRNA-Py)</nobr> | <nobr>2025.01<br><sub>preprint</sub></nobr> | <nobr>Encoder-only</nobr> | - | <nobr>GENCODE + RefSeq + NONCODE (536K seqs)</nobr> | <nobr>CSE / k-mer / nt</nobr> |
 | <nobr>**G4mer**</nobr> | <nobr>Specialized RNA Foundation Models</nobr> | <nobr>[Paper](https://www.nature.com/articles/s41467-025-65020-7)</nobr> | <nobr>[Code](https://huggingface.co/Biociphers/g4mer)</nobr> | <nobr>2025.11</nobr> | <nobr>Encoder-only</nobr> | <nobr>46M</nobr> | <nobr>Human transcriptome (G-quadruplex)</nobr> | <nobr>SNT</nobr> |
 | <nobr>**Orthrus**</nobr> | <nobr>Specialized RNA Foundation Models</nobr> | <nobr>[Paper](https://www.nature.com/articles/s41592-026-03064-3)</nobr> | <nobr>[Code](https://huggingface.co/quietflamingo/orthrus-large-4-track)</nobr> | <nobr>2026.04</nobr> | <nobr>Hybrid (SSM)</nobr> | <nobr>1.3M / 10.1M</nobr> | <nobr>GENCODE + RefSeq + Zoonomia (32M transcripts)</nobr> | <nobr>SNT</nobr> |
+| <nobr>**RNAProfile-Q**</nobr> | <nobr>Specialized RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.64898/2026.12.09.772736)</nobr> | - | <nobr>2026.12<br><sub>preprint</sub></nobr> | <nobr>Encoder-only</nobr> | - | - | <nobr>SNT</nobr> |
 
 </details>
 
@@ -1257,6 +1387,8 @@ Models focused on RNA sequence generation or generative transcript modeling.
 | <nobr>**GenerRNA**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.1371/journal.pone.0310814)</nobr> | <nobr>[Code](https://huggingface.co/pfnet/GenerRNA)</nobr> | <nobr>2024.10</nobr> | <nobr>Decoder-only</nobr> | <nobr>350M</nobr> | <nobr>RNAcentral (16.09M seqs, ~17.4B nt)</nobr> | <nobr>BPE</nobr> |
 | <nobr>**RNAGenesis**</nobr> | <nobr>Adapted / Derived RNA Models</nobr> | <nobr>[Paper](https://www.biorxiv.org/content/10.1101/2024.12.30.630826v2)</nobr> | <nobr>[Code](https://huggingface.co/Zaixi/RNAGenesis)</nobr> | <nobr>2024.12<br><sub>preprint</sub></nobr> | <nobr>Encoder + Diffusion</nobr> | <nobr>1B</nobr> | <nobr>RNAcentral clustered ncRNA</nobr> | <nobr>Hybrid N-gram</nobr> |
 | <nobr>**EVA**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](https://www.biorxiv.org/content/10.64898/2026.03.17.712398v2)</nobr> | - | <nobr>2026.03<br><sub>preprint</sub></nobr> | <nobr>Decoder-only (MoE)</nobr> | - | <nobr>114M+ full-length RNA seqs</nobr> | - |
+| <nobr>**RiboLoop**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](http://arxiv.org/abs/2612.12434v1)</nobr> | - | <nobr>2026.12<br><sub>preprint</sub></nobr> | <nobr>Decoder-only</nobr> | - | - | <nobr>SNT</nobr> |
+| <nobr>**-**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](http://arxiv.org/abs/2612.35952v1)</nobr> | - | <nobr>2026.12<br><sub>preprint</sub></nobr> | <nobr>Specialized</nobr> | - | - | <nobr>SNT</nobr> |
 
 </details>
 
@@ -1272,6 +1404,10 @@ General-purpose RNA models covering multiple RNA types.
 | <nobr>**UltraGen**</nobr> | <nobr>Specialized RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.21203/rs.3.rs-4461517/v2)</nobr> | - | <nobr>2025.05</nobr> | <nobr>Encoder-only</nobr> | <nobr>33.5M</nobr> | <nobr>UltraSelex (10M in vitro-synthesized RNA seqs)</nobr> | <nobr>SNT</nobr> |
 | <nobr>**RNALens**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](https://www.biorxiv.org/content/10.1101/2025.07.20.665722v1)</nobr> | <nobr>[Code](https://github.com/oomics/RNALens)</nobr> | <nobr>2025.07<br><sub>preprint</sub></nobr> | <nobr>Encoder-only</nobr> | <nobr>469M</nobr> | <nobr>Multispecies genomic + 5'UTR sequences</nobr> | <nobr>BPE</nobr> |
 | <nobr>**RIBOSPAN**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](https://arxiv.org/abs/2608.22849v2)</nobr> | <nobr>[Code](https://github.com/GAIR-NLP/RIBOSPAN-FM)</nobr> | <nobr>2026.08<br><sub>preprint</sub></nobr> | <nobr>Encoder-only</nobr> | <nobr>1.61B</nobr> | <nobr>RNAcentral v26 + Ensembl (67.6M seqs, 85.7B nt)</nobr> | <nobr>SNT</nobr> |
+| <nobr>**TDMDErnie**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.64898/2026.12.21.775852)</nobr> | - | <nobr>2026.12<br><sub>preprint</sub></nobr> | <nobr>Encoder-only</nobr> | - | - | <nobr>SNT</nobr> |
+| <nobr>**OmegaRNA**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.64898/2026.12.21.775736)</nobr> | - | <nobr>2026.12<br><sub>preprint</sub></nobr> | <nobr>Encoder-only</nobr> | - | - | <nobr>SNT</nobr> |
+| <nobr>**LUNA-FM**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.1080/15476286.2026.2763191)</nobr> | - | <nobr>2026.12</nobr> | <nobr>Encoder-only</nobr> | - | - | <nobr>SNT</nobr> |
+| <nobr>**Duet-m7G**</nobr> | <nobr>Core RNA Foundation Models</nobr> | <nobr>[Paper](https://doi.org/10.1016/j.ijbiomac.2026.155691)</nobr> | - | <nobr>2026.12</nobr> | <nobr>Encoder-only</nobr> | - | - | <nobr>SNT</nobr> |
 
 </details>
 
